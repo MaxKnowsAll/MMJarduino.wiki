@@ -81,6 +81,8 @@ delay(1000); // wait for 15 seconds
 }
 ````
 Apr 25 Progress: Struggling to get dual traffic light to work.
+![IMG_6199](https://user-images.githubusercontent.com/131699519/234379054-f6ed56ad-e47d-422f-ae5e-0e80b2e3b03a.jpg)
+
 
 ````
 // light one
