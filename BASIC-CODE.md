@@ -42,7 +42,10 @@ void changeLights(){
 }
 ````
 Pedestrian crossing
-![unnamed (1)](https://user-images.githubusercontent.com/131699519/234367529-73b14cb3-0abf-42b1-9960-53a45e86a581.jpg)
+
+https://user-images.githubusercontent.com/131699519/234373826-42f7ae7d-4063-4109-9642-18befd6e1c05.mov
+
+
 
 ````
 int red = 10;
