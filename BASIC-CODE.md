@@ -145,6 +145,7 @@ void changeLights(){
 
 April 26th Progress: Figured out why board wasn't working. Cause: MISPLACED WIRING BY MAX.
 Code was also rewrote in the process.
+
 https://user-images.githubusercontent.com/131699519/234660334-bb70e249-c190-4117-af91-523b964fe21b.mov
 
 ````
