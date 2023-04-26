@@ -143,6 +143,66 @@ void changeLights(){
 }
 ````
 
+April 26th Progress: Figured out why board wasn't working. Cause: MISPLACED WIRING BY MAX.
+Code was also rewrote in the process.
 https://user-images.githubusercontent.com/131699519/234660334-bb70e249-c190-4117-af91-523b964fe21b.mov
 
+````
+// light one
+int red1 = 10;
+int yellow1 = 9;
+int green1 = 8;
+
+// light two
+int red2 = 13;
+int yellow2 = 12;
+int green2 = 11;
+
+void setup(){
+  // light one
+  pinMode(red1, OUTPUT);
+  pinMode(yellow1, OUTPUT);
+  pinMode(green1, OUTPUT);
+
+  // light two
+  pinMode(red2, OUTPUT);
+  pinMode(yellow2, OUTPUT);
+  pinMode(green2, OUTPUT);
+}
+
+void loop(){
+changeLights();
+delay(1000);
+}
+
+void changeLights(){
+  // turn yellows off and turn on first green and second red
+  digitalWrite(yellow1, LOW);
+  digitalWrite(yellow2, LOW);
+  digitalWrite(green1, HIGH);
+  digitalWrite(red2, HIGH);
+  delay(5000);
+
+  // turn off first green and second red, turn on both yellows
+  digitalWrite(green1, LOW);
+  digitalWrite(red2, LOW);
+  digitalWrite(yellow1, HIGH);
+  digitalWrite(yellow2, HIGH);
+  delay(3000);
+
+  // turn both yellows off, and now turn on first red and second green
+  digitalWrite(yellow1, LOW);
+  digitalWrite(yellow2, LOW);
+  digitalWrite(red1, HIGH);
+  digitalWrite(green2, HIGH);
+  delay(5000);
+
+  // turn off first red and second green, turn on both yellows on again
+  digitalWrite(red1, LOW);
+  digitalWrite(green2, LOW);
+  digitalWrite(yellow1, HIGH);
+  digitalWrite(yellow2, HIGH);
+  delay(3000);
+  
+}
 ````
