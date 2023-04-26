@@ -141,3 +141,8 @@ void changeLights(){
   digitalWrite(red2, HIGH);
   delay(4000);
 }
+````
+
+https://user-images.githubusercontent.com/131699519/234660334-bb70e249-c190-4117-af91-523b964fe21b.mov
+
+````
