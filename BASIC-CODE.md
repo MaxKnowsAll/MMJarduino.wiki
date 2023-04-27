@@ -214,3 +214,66 @@ https://user-images.githubusercontent.com/131699519/234965183-eef52ea2-f244-4c8d
 
 ````
 
+// light one
+int red1 = 10;
+int yellow1 = 9;
+int green1 = 8;
+
+// light two
+int red2 = 13;
+int yellow2 = 12;
+int green2 = 11;
+
+//buzzer
+int buzzerPin = 7;
+
+void setup() {
+  // light one
+  pinMode(red1, OUTPUT);
+  pinMode(yellow1, OUTPUT);
+  pinMode(green1, OUTPUT);
+
+  // light two
+  pinMode(red2, OUTPUT);
+  pinMode(yellow2, OUTPUT);
+  pinMode(green2, OUTPUT);
+
+  // buzzer
+  pinMode(buzzerPin, OUTPUT);
+}
+
+void loop() {
+  changeLights();
+}
+
+void changeLights() {
+  // turn both yellows off, and opposite green and red
+  digitalWrite(green1, HIGH);
+  digitalWrite(red1, LOW);
+  digitalWrite(yellow2, LOW);
+  digitalWrite(red2, HIGH);
+  digitalWrite(buzzerPin, HIGH);
+  delay(7000);
+
+  // turn both yellows on
+  digitalWrite(buzzerPin, LOW);
+  digitalWrite(green1, LOW);
+  digitalWrite(yellow1, HIGH);
+  delay(3000);
+
+  // turn both yellows off, and opposite green and red
+  digitalWrite(yellow1, LOW);
+  digitalWrite(red1, HIGH);
+  digitalWrite(red2, LOW);
+  digitalWrite(green2, HIGH);
+  digitalWrite(buzzerPin, HIGH);
+  delay(7000);
+
+  // both yellows on again
+  digitalWrite(buzzerPin, LOW);
+  digitalWrite(yellow2, HIGH);
+  digitalWrite(green2, LOW);
+  delay(3000);
+}
+
+````
