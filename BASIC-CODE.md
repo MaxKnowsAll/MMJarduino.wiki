@@ -207,3 +207,10 @@ void changeLights(){
   
 }
 ````
+April 27th progress day, got buzzer to activate when green, fixed traffic light to be realistic and Josh got traffic light done same thing as yesterday 
+for us.
+
+https://user-images.githubusercontent.com/131699519/234965183-eef52ea2-f244-4c8d-b44a-bc2d12e9d13f.mov
+
+````
+
