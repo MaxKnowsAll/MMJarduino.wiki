@@ -281,3 +281,43 @@ void changeLights() {
 ![unnamed (2)](https://user-images.githubusercontent.com/131699519/235218948-308adaf4-e515-49ec-85b3-907b0f20a890.jpg)
 ![unnamed (3)](https://user-images.githubusercontent.com/131699519/235218971-cdde2c11-5436-4704-adf8-a55a95378294.jpg)
 ````
+int red = 10;
+int yellow = 9;
+int green = 8;
+//buzzer
+int buzzerPin = 7;
+void setup(){
+pinMode(red, OUTPUT);
+pinMode(yellow, OUTPUT);
+pinMode(green, OUTPUT);
+pinMode(buzzerPin, OUTPUT);}
+
+void loop(){
+changeLights();
+delay(15000);
+}
+
+void changeLights(){
+// green off, yellow on for 3 seconds
+digitalWrite(green, LOW);
+digitalWrite(yellow, HIGH);
+digitalWrite(buzzerPin, HIGH);
+delay(3000);
+
+// turn off yellow, then turn red on for 5 seconds
+digitalWrite(yellow, LOW);
+digitalWrite(red, HIGH);
+ digitalWrite(buzzerPin, LOW);
+delay(5000);
+
+// red and yellow on for 2 seconds (red is already on though)
+digitalWrite(yellow, HIGH);
+delay(2000);
+
+// turn off red and yellow, then turn on green
+digitalWrite(yellow, LOW);
+digitalWrite(red, LOW);
+digitalWrite(green, HIGH);
+delay(3000);
+}
+````
