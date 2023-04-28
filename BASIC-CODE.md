@@ -277,3 +277,7 @@ void changeLights() {
 }
 
 ````
+28th- Restarted board and put in 7 digit lcd for cross walk no code today for that board. Josh no luck on board but code is working
+![unnamed (2)](https://user-images.githubusercontent.com/131699519/235218948-308adaf4-e515-49ec-85b3-907b0f20a890.jpg)
+![unnamed (3)](https://user-images.githubusercontent.com/131699519/235218971-cdde2c11-5436-4704-adf8-a55a95378294.jpg)
+````
