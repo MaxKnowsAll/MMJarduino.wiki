@@ -321,3 +321,8 @@ digitalWrite(green, HIGH);
 delay(3000);
 }
 ````
+![IMG_6243](https://user-images.githubusercontent.com/131699519/235513321-ddd3d067-2bcb-4e37-b2d4-719dd5073c7d.jpg)
+![IMG_6242](https://user-images.githubusercontent.com/131699519/235513331-680853ae-edaf-42ba-b70a-e0f22738d03a.jpg)
+Joshes code works and buzzer makes noise but code doesn't go through arduino.
+Me and Maheen have started working the lcd for light switch.
+````
