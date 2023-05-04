@@ -367,3 +367,6 @@ void changeLights(){
 ![IMG_6268](https://user-images.githubusercontent.com/131699519/236020216-fb9fc2e5-0a84-4203-a930-15a7aaa0be83.jpg)
 SOS LCD DISPLAY IS REALLY HARD But little progress we have started again and josh has finished both lights and working on buzzer
 ````
+Watch video, finished the lcd got it to work and moves back and forth
+https://user-images.githubusercontent.com/131699519/236288731-be35a1b7-a44c-4216-95d4-8da63a59bcee.mov
+
