@@ -370,3 +370,37 @@ SOS LCD DISPLAY IS REALLY HARD But little progress we have started again and jos
 Watch video, finished the lcd got it to work and moves back and forth
 https://user-images.githubusercontent.com/131699519/236288731-be35a1b7-a44c-4216-95d4-8da63a59bcee.mov
 
+
+````
+#include <LiquidCrystal.h>
+
+LiquidCrystal lcd(1, 2, 4, 5, 6, 7);
+const int shiftDelay = 200; // delay between shifts in milliseconds
+const int pauseDelay = 5000; // pause at each end of the display in milliseconds
+
+void setup() {
+  lcd.begin(16, 2);
+  lcd.setCursor(0, 0);
+  lcd.print("MAX SUCKS");
+  lcd.setCursor(0, 1);
+  lcd.print("aaaa");
+}
+
+void loop() {
+  // Shift to the right
+  for (int i = 0; i < 16; i++) {
+    lcd.scrollDisplayRight();
+    delay(shiftDelay);
+  }
+  delay(pauseDelay);
+  
+  // Shift back to the left
+  for (int i = 0; i < 16; i++) {
+    lcd.scrollDisplayLeft();
+    delay(shiftDelay);
+  }
+  delay(pauseDelay);
+}
+````
+
+
