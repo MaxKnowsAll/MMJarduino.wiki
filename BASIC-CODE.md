@@ -463,3 +463,12 @@ digitalWrite(outB,HIGH);
 analogWrite(outC,0);
 }
 }
+````
+
+https://user-images.githubusercontent.com/131699519/236895240-3c4c4638-7b9d-4a49-ace7-e1209cd6b19a.mov
+
+
+https://user-images.githubusercontent.com/131699519/236895231-367c9c93-b493-4107-ab0a-fb5d8dd8a211.mov
+Got code to display walking man and got buzzer to work with sensor
+
+````
