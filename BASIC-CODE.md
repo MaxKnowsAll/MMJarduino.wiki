@@ -369,7 +369,7 @@ SOS LCD DISPLAY IS REALLY HARD But little progress we have started again and jos
 ````
 Watch video, finished the lcd got it to work and moves back and forth
 https://user-images.githubusercontent.com/131699519/236288731-be35a1b7-a44c-4216-95d4-8da63a59bcee.mov
-
+````
 
 ````
 #include <LiquidCrystal.h>
@@ -401,7 +401,9 @@ void loop() {
   }
   delay(pauseDelay);
 }
-````
+
+
+
 ````
 may 8 Joshua's program for sensor and buzzer
 
