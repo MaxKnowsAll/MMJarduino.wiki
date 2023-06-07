@@ -325,6 +325,7 @@ delay(3000);
 ![IMG_6242](https://user-images.githubusercontent.com/131699519/235513331-680853ae-edaf-42ba-b70a-e0f22738d03a.jpg)
 Joshes code (same as last buzzer code above) works and buzzer makes noise but code doesn't go through arduino.
 Me and Maheen have started working the lcd for light switch.
+
 ````
 May 2 Maheen and Max weren't here. I was trying my luck with the buzzer so far no luck. I have used another code and taken off the other parts for the buzzer. so far it still did not upload to the board using only the traffic light code my board does not want to use the code. it still uses the code that lights up everything
 int red = 10;
@@ -402,11 +403,10 @@ void loop() {
   delay(pauseDelay);
 }
 
-
-
 ````
 may 8 Joshua's program for sensor and buzzer
 
+````
 #define echo 2
 #define trig 3
 #define outA 8// Red LED
@@ -468,14 +468,15 @@ analogWrite(outC,0);
 }
 ````
 
+
 https://user-images.githubusercontent.com/131699519/236895240-3c4c4638-7b9d-4a49-ace7-e1209cd6b19a.mov
 
 
 https://user-images.githubusercontent.com/131699519/236895231-367c9c93-b493-4107-ab0a-fb5d8dd8a211.mov
 Got code to display walking man and got buzzer to work with sensor
 
-````
 
+````
 #include  <LiquidCrystal.h>
 LiquidCrystal lcd(1, 2, 4, 5, 6, 7); // rs , en, d4, d5, d6, d7  
 
@@ -978,5 +979,4 @@ void ManslipL(){
   lcd.write(6);
   delay(x);
 }
-
 ````
